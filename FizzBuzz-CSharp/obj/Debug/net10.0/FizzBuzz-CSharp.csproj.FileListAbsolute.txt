@@ -1,0 +1,14 @@
+C:\Users\USER\paradaya\FizzBuzz-CSharp\obj\Debug\net10.0\FizzBuzz-CSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\paradaya\FizzBuzz-CSharp\obj\Debug\net10.0\FizzBuzz-CSharp.AssemblyInfoInputs.cache
+C:\Users\USER\paradaya\FizzBuzz-CSharp\obj\Debug\net10.0\FizzBuzz-CSharp.AssemblyInfo.cs
+C:\Users\USER\paradaya\FizzBuzz-CSharp\obj\Debug\net10.0\FizzBuzz-CSharp.csproj.CoreCompileInputs.cache
+C:\Users\USER\paradaya\FizzBuzz-CSharp\bin\Debug\net10.0\FizzBuzz-CSharp.exe
+C:\Users\USER\paradaya\FizzBuzz-CSharp\bin\Debug\net10.0\FizzBuzz-CSharp.deps.json
+C:\Users\USER\paradaya\FizzBuzz-CSharp\bin\Debug\net10.0\FizzBuzz-CSharp.runtimeconfig.json
+C:\Users\USER\paradaya\FizzBuzz-CSharp\bin\Debug\net10.0\FizzBuzz-CSharp.dll
+C:\Users\USER\paradaya\FizzBuzz-CSharp\bin\Debug\net10.0\FizzBuzz-CSharp.pdb
+C:\Users\USER\paradaya\FizzBuzz-CSharp\obj\Debug\net10.0\FizzBuzz-CSharp.dll
+C:\Users\USER\paradaya\FizzBuzz-CSharp\obj\Debug\net10.0\refint\FizzBuzz-CSharp.dll
+C:\Users\USER\paradaya\FizzBuzz-CSharp\obj\Debug\net10.0\FizzBuzz-CSharp.pdb
+C:\Users\USER\paradaya\FizzBuzz-CSharp\obj\Debug\net10.0\FizzBuzz-CSharp.genruntimeconfig.cache
+C:\Users\USER\paradaya\FizzBuzz-CSharp\obj\Debug\net10.0\ref\FizzBuzz-CSharp.dll
